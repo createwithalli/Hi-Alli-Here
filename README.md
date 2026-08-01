@@ -5,6 +5,9 @@
 
 *A creative technologist blending design, branding, digital experiences, AI, and business strategy into projects that leave a lasting impression.*
 
+### 📌 Featured Repository
+[**Hi-Alli-Here**](https://github.com/createwithalli/Hi-Alli-Here) — my profile hub for links, projects, and updates.
+
 ---
 
 [![Email](https://img.shields.io/badge/Email-Collabs%40createwithalli.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Collabs@createwithalli.com)
