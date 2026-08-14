@@ -1,9 +1,9 @@
 <div align="center">
 
-# Hi, I'm Alicia (Alli) 👋
-### Founder of Immersive Graphix Studios | Immersive Graphix Web LLC
+# Welcome to My Page 👋
+### I'm Alicia (Alli) — Founder of Immersive Graphix Studios | Immersive Graphix Web LLC
 
-*A creative technologist blending design, branding, digital experiences, AI, and business strategy into projects that leave a lasting impression.*
+*I blend design, branding, digital experiences, AI, and business strategy to create work that leaves a lasting impression.*
 
 ---
 
