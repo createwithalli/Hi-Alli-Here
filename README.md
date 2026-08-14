@@ -41,10 +41,10 @@ Whether it's building a brand from scratch, designing marketing materials, devel
 
 ## 🚀 Featured Projects & Live Work
 
-| Project / Platform | Description | Status |
-| :--- | :--- | :--- |
-| **Immersive Graphix** | Digital design, branding, and modern web solutions | 🟢 Live |
-| **AI Workflows** | Custom automation & creative integration | 🛠️ In Active Dev |
+| Project / Platform | Status |
+| :--- | :--- |
+| **Immersive Graphix** | 🟢 Live |
+| **AI Workflows** | 🛠️ In Active Dev |
 
 ---
 
